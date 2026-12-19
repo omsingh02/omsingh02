@@ -74,7 +74,7 @@ Looking for internships. I usually reply within a day.
 | **[hark](https://github.com/omsingh02/hark)** | Always-on song recognition for Linux, published as an MPRIS2 player for Waybar, GNOME, KDE and playerctl. Rust. |
 | **[hivectl](https://github.com/omsingh02/hivectl)** | Per-key RGB, live animations and a music visualizer for the Kreo Hive 98 on Linux, straight over hidraw. Python. [Demo](https://hivectl.vercel.app). |
 | **[Reel](https://reel.omsingh.me)** | A private-first movie and TV watchlist with episode progress, stats and an MCP server. React, Supabase. |
-| **[Bunny Runner](https://bunny.omsingh.me)** | A 3D endless runner for the browser. About 31 KB of its own code. Three.js. |
+| **[Bunny Runner](https://bunny.omsingh.me)** | A 3D endless runner for the browser. About 34 KB gzipped of its own code. Three.js. |
 | **[tempmail-watcher](https://github.com/omsingh02/tempmail-watcher)** | A CLI that waits for a verification email and copies the code or link to your clipboard. |
 
 <br />
